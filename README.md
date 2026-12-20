@@ -1,8 +1,10 @@
 # Basal GUI + PDF / Biodex Extractor
 
-Lokalny interfejs desktopowy (Tkinter) do silnika decyzyjnego **[basal](https://github.com/rkinas/basal)** (autor: Remek Kinas) z wbudowanym wczytywaniem plików PDF oraz parserem raportów izokinetycznych **Biodex** (*Comprehensive* oraz *ACLR Return to Play*), inspirowanym rozwiązaniem [biokineticum/kinesiology_analyzer_center](https://github.com/biokineticum/kinesiology_analyzer_center).
+Lokalny interfejs desktopowy (Tkinter) dla silnika decyzyjnego **[rkinas/basal](https://github.com/rkinas/basal)** (autor: Remek Kinas, modele na [Hugging Face](https://huggingface.co/Remek)) z wbudowanym wczytywaniem plików PDF oraz parserem raportów izokinetycznych **Biodex** (*Comprehensive* oraz *ACLR Return to Play*), inspirowanym rozwiązaniem [biokineticum/kinesiology_analyzer_center](https://github.com/biokineticum/kinesiology_analyzer_center).
 
 Wszystko działa **w 100% lokalnie** (bez wysyłania dokumentów ani danych pacjentów do chmury).
+
+> **Projekt bazowy:** Cały silnik inferencji, API `/v1/systemone` oraz modele decyzyjne pochodzą z oficjalnego repozytorium **[github.com/rkinas/basal](https://github.com/rkinas/basal)** — to repozytorium dostarcza wyłącznie lekkie lokalne GUI i ekstraktor PDF.
 
 ## Funkcje
 
