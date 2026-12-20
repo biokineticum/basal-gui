@@ -1,0 +1,2 @@
+basal-sdk>=3.0.7
+pymupdf>=1.23.0
